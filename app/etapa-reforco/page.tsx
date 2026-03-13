@@ -29,7 +29,7 @@ function EtapaReforcoContent() {
         </p>
 
         <div className="inline-flex items-center justify-center px-4 py-2 rounded-full bg-green-500/10 border border-green-500/30 text-[10px] font-black uppercase tracking-widest text-green-400 mb-6">
-          Escolha registrada com sucesso
+          ESCOLHA REGISTRADA COM SUCESSO
         </div>
 
         <h1 className="text-4xl md:text-5xl font-black uppercase italic leading-tight">
@@ -41,7 +41,7 @@ function EtapaReforcoContent() {
           <div className="flex items-end justify-between gap-4">
             <div>
               <p className="text-[10px] uppercase font-black text-zinc-500 mb-1">
-                Seu depósito
+                SEU DEPÓSITO
               </p>
               <p className="text-4xl font-black italic text-white">
                 R$ {valor}
@@ -50,7 +50,7 @@ function EtapaReforcoContent() {
 
             <div className="text-right">
               <p className="text-[10px] uppercase font-black text-green-400 mb-1">
-                Alvo da IA
+                ALVO DA IA
               </p>
               <p className="text-4xl font-black italic text-green-400">
                 R$ {alvo}
@@ -69,7 +69,7 @@ function EtapaReforcoContent() {
 
         <div className="mt-5 bg-zinc-900 border border-zinc-800 rounded-2xl p-4 text-left">
           <p className="text-green-400 text-sm font-black uppercase mb-3">
-            O que acontece depois:
+            O QUE ACONTECE DEPOIS:
           </p>
 
           <ul className="space-y-2 text-sm text-zinc-300">
